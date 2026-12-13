@@ -21,6 +21,7 @@ Ensure the following tools are installed and available in your system `PATH` (Ka
 git clone [https://github.com/nagpureprajwal10-cell/recon-pipeline.git](https://github.com/nagpureprajwal10-cell/recon-pipeline.git)
 cd recon-pipeline
 python3 recon_pipeline.py -d example.com -o reports
+```
 
 ## Demo Output
 ![Recon Pipeline Terminal Output](demo_output.png)
